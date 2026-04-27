@@ -1,0 +1,24 @@
+{
+  "name": "sage-dev-cli",
+  "version": "1.0.0",
+  "description": "Developer CLI for project health checks, scaffolding, and automation. Audits repos for CI, tests, docs, and security hygiene.",
+  "main": "src/index.js",
+  "bin": {
+    "sage": "src/index.js"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "start": "node src/index.js"
+  },
+  "keywords": ["cli", "developer-tools", "project-health", "scaffolding", "automation"],
+  "author": "Jason Teixeira <sage@sageideas.org>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JasonTeixeira/sage-cli"
+  },
+  "homepage": "https://sageideas.dev",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
